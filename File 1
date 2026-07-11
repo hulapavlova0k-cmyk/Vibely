@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Social</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <h1>Fusion Social</h1>
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">Explorer</a>
+      <a href="#">Profil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="create-post">
+      <h2>Créer une publication</h2>
+      <textarea id="postContent" placeholder="Partage une idée, une vidéo, un projet..."></textarea>
+      <button id="publishBtn">Publier</button>
+    </section>
+
+    <section class="feed" id="feed">
+      <article class="post">
+        <div class="post-header">
+          <img src="https://i.pravatar.cc/50?img=1" alt="Avatar" />
+          <div>
+            <h3>Alex</h3>
+            <p>Passionné de vidéo 🎬</p>
+          </div>
+        </div>
+        <p>Bienvenue sur Fusion Social ! 🚀</p>
+        <div class="post-actions">
+          <button class="like-btn">❤️ 0</button>
+          <button class="comment-btn">💬 Commenter</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
