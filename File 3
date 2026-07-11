@@ -1,0 +1,40 @@
+const publishBtn = document.getElementById("publishBtn");
+const postContent = document.getElementById("postContent");
+const feed = document.getElementById("feed");
+
+publishBtn.addEventListener("click", () => {
+  const content = postContent.value.trim();
+
+  if (content === "") {
+    alert("Écris quelque chose avant de publier.");
+    return;
+  }
+
+  const post = document.createElement("article");
+  post.classList.add("post");
+
+  post.innerHTML = `
+    <div class="post-header">
+      <img src="https://i.pravatar.cc/50?img=2" alt="Avatar" />
+      <div>
+        <h3>Toi</h3>
+        <p>Nouveau membre</p>
+      </div>
+    </div>
+    <p>${content}</p>
+    <div class="post-actions">
+      <button class="like-btn">❤️ 0</button>
+      <button class="comment-btn">💬 Commenter</button>
+    </div>
+  `;
+
+  feed.prepend(post);
+  postContent.value = "";
+
+  const likeBtn = post.querySelector(".like-btn");
+  let likes = 0;
+  likeBtn.addEventListener("click", () => {
+    likes++;
+    likeBtn.textContent = `❤️ ${likes}`;
+  });
+});
